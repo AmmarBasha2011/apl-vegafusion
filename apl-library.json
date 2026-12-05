@@ -1,0 +1,20 @@
+{
+  "name": "vegafusion",
+  "package": "vegafusion",
+  "version": "1.0.0",
+  "title": "مكتبة vegafusion — مكتبة vegafusion للغة APL للغة APL",
+  "description": "مكتبة vegafusion للغة APL. كلمات عربية للغة APL تلف حزمة vegafusion.",
+  "entry": "vegafusion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vegafusion"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vegafusion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vegafusion"
+}
